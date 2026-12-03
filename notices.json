@@ -2,6 +2,21 @@
   "format": 1,
   "notices": [
     {
+      "id": "2026-12-nearby",
+      "date": "2026-12-04",
+      "title": {
+        "ko": "일정 사이 +로 주변을 찾아보세요",
+        "en": "Find places nearby with the + in your itinerary"
+      },
+      "body": {
+        "ko": "안녕하세요, 트립찜 개발자입니다.\n\n일정을 짜다 보면 \"이 근처에 한 곳만 더 넣고 싶은데\" 싶을 때가 있습니다. 그럴 때마다 구글 지도를 열고, 그 동네를 다시 찾아가야 했지요.\n\n이제 일정의 장소와 장소 사이에 있는 **+**를 눌러 보세요.\n**주변 명소 · 주변 맛집 · 주변 숙소** 중 하나를 고르면, 위쪽 장소 근처를 구글 지도가 바로 보여 줍니다.\n\n마음에 드는 곳을 찾았다면 링크를 복사해 트립찜으로 돌아오세요.\n+를 눌렀던 바로 그 자리에 빈 카드가 기다리고 있습니다. **붙여넣기**를 누르면 그 자리에 들어갑니다.\n\n장소를 눌러 열리는 화면의 **길찾기** 아래에도 **주변 찾기**가 있습니다.\n\n트립찜은 여전히 장소를 직접 찾아 드리지 않습니다. 찾는 일은 그 일을 가장 잘하는 지도에 맡기고, 다녀오는 길만 짧게 만들었습니다.\n\n써 보시고 불편한 점이 있으면 **앱스토어 리뷰**나 [메일](mailto:tripjjim.app@icloud.com)로 알려 주세요.\n늘 고맙습니다.",
+        "en": "Hello, I'm the developer of TripJJim.\n\nWhile planning a day, you sometimes think, \"I'd like one more place around here.\" Until now that meant opening Google Maps and finding the neighborhood all over again.\n\nNow tap the **+** between two places in your itinerary.\nChoose **Nearby attractions**, **Nearby restaurants**, or **Nearby hotels**, and Google Maps opens right around the place above.\n\nFound one you like? Copy its link and come back to TripJJim.\nAn empty card is waiting exactly where you tapped +. Tap **Paste** and the place goes in at that spot.\n\nYou'll also find **Find Nearby** under **Directions** on the screen that opens when you tap a place.\n\nTripJJim still doesn't search for places itself. Finding is left to the maps that do it best. I've only made the trip there and back shorter.\n\nIf anything feels inconvenient, please leave an **App Store review** or [email me](mailto:tripjjim.app@icloud.com).\nThank you, always."
+      },
+      "minVersion": "1.2.2",
+      "highlight": true,
+      "draft": true
+    },
+    {
       "id": "2026-11-first-hello",
       "date": "2026-11-23",
       "title": {
