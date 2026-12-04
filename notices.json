@@ -13,8 +13,7 @@
         "en": "Hello, I'm the developer of TripJJim.\n\nWhile planning a day, you sometimes think, \"I'd like one more place around here.\" Until now that meant opening Google Maps and finding the neighborhood all over again.\n\nNow tap the **+** between two places in your itinerary.\nChoose **Nearby attractions**, **Nearby restaurants**, or **Nearby hotels**, and Google Maps opens right around the place above.\n\nFound one you like? Copy its link and come back to TripJJim.\nAn empty card is waiting exactly where you tapped +. Tap **Paste** and the place goes in at that spot.\n\nYou'll also find **Find Nearby** under **Directions** on the screen that opens when you tap a place.\n\nTripJJim still doesn't search for places itself. Finding is left to the maps that do it best. I've only made the trip there and back shorter.\n\nIf anything feels inconvenient, please leave an **App Store review** or [email me](mailto:tripjjim.app@icloud.com).\nThank you, always."
       },
       "minVersion": "1.2.2",
-      "highlight": true,
-      "draft": true
+      "highlight": true
     },
     {
       "id": "2026-11-first-hello",
