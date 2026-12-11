@@ -13,8 +13,7 @@
         "en": "Hello, I'm the developer of TripJJim.\n\nWith this update, TripJJim on iPhone has a new **Home** screen. It's the first thing you see when you open the app.\n\nIf you have a trip coming up, Home shows the countdown, your dates, and the time difference and exchange rate at a glance.\nDuring a trip, it shows your next stop and, if you've set a budget, how much you can spend today.\n\nHome is also where you'll find the new city guides.\n**Tokyo, Osaka, Sapporo, Fukuoka, Takamatsu, Taipei, and Bangkok**: what's new, the neighborhoods, getting around, money, and etiquette for each of the seven.\nIf a guide makes you want to go, tap **Plan a Trip Here** to start a trip right away.\n\nDuring a trip, if a place on today's itinerary is closed today according to the guide, Home will let you know that day.\nThe guides were checked in December 2026, so please double-check opening hours and prices before you go.\n\nSettings has moved to the top right of Home.\nOn iPad in full screen and on Mac, you'll still see the familiar three-column layout. Home and the guides are on iPhone.\n\nIf anything feels inconvenient, or you spot something wrong in a guide, please leave an **App Store review** or [email me](mailto:tripjjim.app@icloud.com).\nThank you, always."
       },
       "minVersion": "1.3",
-      "highlight": true,
-      "draft": true
+      "highlight": true
     },
     {
       "id": "2026-12-nearby",
